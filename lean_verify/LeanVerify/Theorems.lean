@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms strain_reentrancy_blocked
+#print axioms strain_underpaid_rejected
+#print axioms strain_zero_owner_rejected
+#print axioms strain_mint_preserves_cap
+#print axioms strain_mint_conserves_supply_diff
+end LeanVerify
